@@ -1,0 +1,55 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: rgb(39, 39, 112);
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(49, 49, 146);
+}
+
+header h2{
+    font-size: larger;
+    color: white;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.task-entry{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.task-assigned{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+input{
+    border: none;
+    border-radius: 4px;
+    width: 90%;
+    height: 30px;
+}
+
+button{
+    border: none;
+    border-radius: 4px;
+    height: 30px;
+    background-color: rgb(110, 150, 245);
+    color: rgb(4, 7, 13);
+}
+
+li {
+    font-size: large;
+}
